@@ -56,45 +56,24 @@ I enjoy learning through hands-on projects, experimenting with emerging technolo
 
 I enjoy turning ideas into functional applications and interactive digital products. Here are some of my current projects.
 
-### 01. MiniDB — My Own Database Engine
+### 01. VoiceBeam — Instant Voice Relay ⭐ Flagship
 
-My own database engine, built from scratch in pure Python — no SQLite. Transactions, a real B-tree index, JOINs, GROUP BY, ALTER TABLE and a TCP server. Built section by section to understand how real engines work.
-
-**Key Features**
-- 88/88 Tests Passing
-- Transactions
-- Real B-Tree Index
-- INNER JOIN, GROUP BY / HAVING, DISTINCT
-- ALTER TABLE
-- Studio Web Viewer
-- TCP Server
-
-**Technology Stack:** Python (pure standard library)
-
-🔗 [GitHub Repository](https://github.com/hossainabirdev/minidb)
-
-[![MiniDB](https://github-readme-stats.vercel.app/api/pin/?username=hossainabirdev&repo=minidb&bg_color=FAF6EE&title_color=0B3D2E&text_color=4A4A42&icon_color=A8842C&border_color=E5DCC3)](https://github.com/hossainabirdev/minidb)
-
-### 02. CyberLab — Cybersecurity & Computer Science Learning Platform ⭐ Flagship
-
-An interactive educational platform designed to make cybersecurity and computer science learning more engaging through structured lessons, progressive levels, practical labs, missions, and CTF challenges. Every lesson is written like a textbook chapter, with a live terminal beside the content.
+A direct voice-relay app: claim a unique @ID, and accepted friends can speak or ring straight out of your phone speaker — no incoming-call screen, the app stays in place like a speaker box. Hold Speak clips, live Direct Mic, Voice Rec and Ring Ping, with disappearing voice that auto-removes after it is heard.
 
 **Key Features**
-- 333 Learning Lessons
-- 32 Progressive Levels
-- 29 Practical Labs
-- 16 Missions
-- 19 CTF Challenges
-- 6 Languages
-- Progressive Web App (PWA)
+- Direct @ID Routing
+- Hold Speak, Direct Mic, Voice Rec & Ring Ping
+- Closed-App Push Wake-Up (FCM)
+- Disappearing Voice with Heard Indicator
+- Channels, Emergency Contacts & Quiet Hours
+- Android APK + Installable PWA
 
-**Technology Stack:** TypeScript · React · Cloudflare Workers · Cloudflare D1
+**Technology Stack:** TypeScript · React · Cloudflare Workers · Durable Objects · Capacitor · Firebase Cloud Messaging
 
-🔗 [CyberLab — Live Application](https://cyberlab27.pages.dev) · [GitHub Repository](https://github.com/hossainabirdev/CyberLab)
+🔗 [VoiceBeam — Live Application](https://voicebeam.hossainabirdev.workers.dev)
 
-[![CyberLab](https://github-readme-stats.vercel.app/api/pin/?username=hossainabirdev&repo=CyberLab&bg_color=FAF6EE&title_color=0B3D2E&text_color=4A4A42&icon_color=A8842C&border_color=E5DCC3)](https://github.com/hossainabirdev/CyberLab)
-
-### 03. ChatBox — Real-Time Communication Platform ⭐ Flagship
+*© 2026 Md. Abir Hossain — All Rights Reserved*
+### 02. ChatBox — Real-Time Communication Platform ⭐ Flagship
 
 A real-time messaging PWA — the best of WhatsApp, Messenger, Instagram and Snapchat in one app, plus what none of them have: 13 games inside your chats, Watch Together, and group games you can spectate live.
 
@@ -110,11 +89,78 @@ A real-time messaging PWA — the best of WhatsApp, Messenger, Instagram and Sna
 
 **Technology Stack:** JavaScript · Supabase · WebRTC · Cloudflare Pages
 
-🔗 [ChatBox — Live Application](https://chatbox01.pages.dev) · [GitHub Repository](https://github.com/hossainabirdev/ChatBox)
+🔗 [ChatBox — Live Application](https://chatbox01.pages.dev)
 
-[![ChatBox](https://github-readme-stats.vercel.app/api/pin/?username=hossainabirdev&repo=ChatBox&bg_color=FAF6EE&title_color=0B3D2E&text_color=4A4A42&icon_color=A8842C&border_color=E5DCC3)](https://github.com/hossainabirdev/ChatBox)
+*© 2026 Md. Abir Hossain — All Rights Reserved*
+### 03. MineAgentCraft — 3D Voxel Game with AI Companion
 
-### 04. Sunset Island — Multiplayer 3D Game
+A browser-based 3D voxel game world with an AI companion that talks, remembers and acts inside the game — build, explore, fight creatures, wire redstone-style contraptions and play mini-games on an in-game retro phone.
+
+**Key Features**
+- 3D Voxel World with Day/Night Cycle
+- AI Companion with Voice & Memory
+- Creatures, Bots & Contraptions
+- Redstone-Style Logic System
+- Mobile Touch Controls
+- Progressive Web App (PWA)
+
+**Technology Stack:** TypeScript · React · Three.js · Vite · Cloudflare
+
+*© 2026 Md. Abir Hossain — All Rights Reserved*
+
+🔗 [MineAgentCraft — Live Application](https://mineagentcarft-3d-game.pages.dev/)
+
+### 04. BoardGames — Ludo, Chess, Carrom & More in One App
+
+Nine classic board games in one app — play online with friends, offline against AI bots, or pass-and-play on one device. Built for the Google Play Store as "BoardGames: Ludo Chess Carrom".
+
+**Key Features**
+- 9 Games: Ludo, Chess, Carrom, Connect 4, Checkers, Tic-Tac-Toe, Memory, Snakes & Ladders, UNO
+- Online Multiplayer Rooms
+- AI Bots for Offline Play
+- Achievements, Wallet & Leaderboards
+- Progressive Web App (PWA)
+
+**Technology Stack:** TypeScript · React · Cloudflare Workers · Cloudflare D1 · Durable Objects
+
+🔗 [BoardGames — Live Application](https://boardgames-online.pages.dev)
+
+*© 2026 Md. Abir Hossain — All Rights Reserved*
+### 05. CyberLab — Cybersecurity & Computer Science Learning Platform ⭐ Flagship
+
+An interactive educational platform designed to make cybersecurity and computer science learning more engaging through structured lessons, progressive levels, practical labs, missions, and CTF challenges. Every lesson is written like a textbook chapter, with a live terminal beside the content.
+
+**Key Features**
+- 333 Learning Lessons
+- 32 Progressive Levels
+- 29 Practical Labs
+- 16 Missions
+- 19 CTF Challenges
+- 6 Languages
+- Progressive Web App (PWA)
+
+**Technology Stack:** TypeScript · React · Cloudflare Workers · Cloudflare D1
+
+🔗 [CyberLab — Live Application](https://cyberlab27.pages.dev)
+
+*© 2026 Md. Abir Hossain — All Rights Reserved*
+### 06. MiniDB — My Own Database Engine
+
+My own database engine, built from scratch in pure Python — no SQLite. Transactions, a real B-tree index, JOINs, GROUP BY, ALTER TABLE and a TCP server. Built section by section to understand how real engines work.
+
+**Key Features**
+- 88/88 Tests Passing
+- Transactions
+- Real B-Tree Index
+- INNER JOIN, GROUP BY / HAVING, DISTINCT
+- ALTER TABLE
+- Studio Web Viewer
+- TCP Server
+
+**Technology Stack:** Python (pure standard library)
+
+*© 2026 Md. Abir Hossain — All Rights Reserved*
+### 07. Sunset Island — Multiplayer 3D Game
 
 A multiplayer 3D experience featuring a shared interactive world, real-time player presence, and in-game communication.
 
@@ -122,7 +168,8 @@ A multiplayer 3D experience featuring a shared interactive world, real-time play
 
 🔗 [Sunset Island — Live Application](https://sunset-island-game.pages.dev)
 
-### 05. WebByAbir — Web Development
+*© 2026 Md. Abir Hossain — All Rights Reserved*
+### 08. WebByAbir — Web Development
 
 A web development initiative focused on creating websites and digital experiences for restaurants, cafés, bakeries, shops, and small businesses. Free homepage demo first; the client only pays after they love the design.
 
@@ -207,11 +254,11 @@ A Bengali educational and explainer channel focused on Technology, AI, history, 
 
 | Technology / Area | Practical Application |
 |---|---|
-| JavaScript | ChatBox, CyberLab, WebByAbir |
+| TypeScript / JavaScript | VoiceBeam, ChatBox, MineAgentCraft, BoardGames, CyberLab, WebByAbir |
 | HTML & CSS | Responsive Web Interfaces and Client Websites |
 | Supabase | ChatBox and Sunset Island |
 | WebRTC | Voice Communication Features in ChatBox |
-| Cloudflare Workers & D1 | CyberLab Backend |
+| Cloudflare Workers, D1 & Durable Objects | VoiceBeam, BoardGames and CyberLab Backends |
 | SQL / PostgreSQL | Database Integration and Management |
 | Python | MiniDB Database Engine and Kaggle ML Experiments |
 | C | University Programming Coursework |
@@ -323,3 +370,7 @@ I value engineering quality, practical problem-solving, responsible AI adoption,
 ---
 
 *Building with curiosity. Learning with purpose. Creating with technology.*
+
+---
+
+© 2026 Md. Abir Hossain. All Rights Reserved.
