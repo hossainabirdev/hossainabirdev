@@ -66,7 +66,8 @@ A direct voice-relay app: claim a unique @ID, and accepted friends can speak or 
 - Closed-App Push Wake-Up (FCM)
 - Disappearing Voice with Heard Indicator
 - Channels, Emergency Contacts & Quiet Hours
-- Android APK + Installable PWA
+- AI Voice Translation (English → Your Language)
+- Android APK, Installable PWA & Windows Tray App
 
 **Technology Stack:** TypeScript · React · Cloudflare Workers · Durable Objects · Capacitor · Firebase Cloud Messaging
 
@@ -118,7 +119,7 @@ Nine classic board games in one app — play online with friends, offline agains
 - 9 Games: Ludo, Chess, Carrom, Connect 4, Checkers, Tic-Tac-Toe, Memory, Snakes & Ladders, UNO
 - Online Multiplayer Rooms
 - AI Bots for Offline Play
-- Achievements, Wallet & Leaderboards
+- 43 Achievements, Wallet & Leaderboards
 - Progressive Web App (PWA)
 
 **Technology Stack:** TypeScript · React · Cloudflare Workers · Cloudflare D1 · Durable Objects
@@ -176,6 +177,8 @@ A web development initiative focused on creating websites and digital experience
 **Technology Stack:** HTML · CSS · JavaScript
 
 🔗 [WebByAbir — Live Website](https://webbyabir.pages.dev)
+
+*© 2026 Md. Abir Hossain — All Rights Reserved*
 
 ---
 
