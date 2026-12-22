@@ -9,7 +9,7 @@ I'm a CSE undergraduate from Bangladesh building toward a career in software eng
 
 AI, cybersecurity, cloud, and creative production are my additional strengths and interests, supporting that core.
 
-I enjoy learning through hands-on projects, experimenting with emerging technologies, and combining engineering with creativity..
+I enjoy learning through hands-on projects, experimenting with emerging technologies, and combining engineering with creativity.
 
 🌐 **Portfolio:** [mdabirhossain.pages.dev](https://mdabirhossain.pages.dev)
 
